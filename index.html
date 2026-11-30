@@ -80,7 +80,7 @@ input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;bord
 .bm{animation:bmb 1.2s ease-in-out infinite}@keyframes bmb{50%{opacity:.45}}
 .rg{visibility:hidden;margin:6px 0 0;padding:10px 14px;border-radius:14px;background:rgba(255,213,122,.24);border:2px solid var(--g2);color:var(--g1);font-weight:700;font-size:.95rem;line-height:1.45}.rg b{letter-spacing:.06em}
 .rg.in{visibility:visible;animation:fi .6s,gl 2s ease-in-out .6s infinite}@keyframes gl{50%{box-shadow:0 0 16px 2px #ffd57a99}}
-.as{margin-bottom:4px}.tr.off{opacity:.4;pointer-events:none}.tr{transition:opacity .3s}
+.tr.big{margin:14px 0 4px}.tr.big .btn{min-width:120px;padding:14px 26px;font-size:1.05rem}
 .go{position:relative;overflow:hidden;width:100%;margin-top:12px;padding:15px 20px;border:0;border-radius:999px;font:800 1.05rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.02em;color:#fff;cursor:pointer;background:linear-gradient(120deg,#0b3d91,#1f6fe0,#0b3d91);background-size:200% 100%;animation:gp 1.6s ease-in-out infinite,gb 4s linear infinite}
 .go::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff88,transparent);transform:skewX(-20deg);animation:gsw 2.2s ease-in-out infinite}
 @keyframes gp{0%,100%{transform:scale(1);box-shadow:0 6px 18px #1f6fe066,0 0 0 0 #1f6fe0aa}50%{transform:scale(1.035);box-shadow:0 8px 24px #1f6fe0aa,0 0 0 10px #1f6fe000}}
@@ -108,9 +108,11 @@ input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;bord
 <div class="tl" id="tl"><div class="t"><span>📅</span><div><small>Fecha</small><b id="f1"></b></div></div><div class="t"><span>🕗</span><div><small>Hora</small><b id="f2"></b></div></div><a class="t" href="https://maps.app.goo.gl/kbfKrcKm3XKzKWvu7?g_st=ac" target="_blank" rel="noopener"><span>📍</span><div><small>Lugar · toca para ver el mapa</small><b id="f3"></b></div></a></div></div>
 <div class="pane"><svg class="bs" viewBox="0 0 240 100" role="img" aria-label="Autobús de transporte gratuito"><defs><linearGradient id="bsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061a40"/><stop offset="1" stop-color="#1f6fe0"/></linearGradient><linearGradient id="bsb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b8cff"/><stop offset="1" stop-color="#0f4bb8"/></linearGradient><clipPath id="bsc"><rect width="240" height="100" rx="14"/></clipPath></defs><g clip-path="url(#bsc)"><rect width="240" height="100" fill="url(#bsk)"/><g fill="#fff"><circle cx="20" cy="14" r="1.2"/><circle cx="58" cy="26" r="1"/><circle cx="104" cy="12" r="1.4"/><circle cx="150" cy="24" r="1"/><circle cx="196" cy="10" r="1.2"/><circle cx="226" cy="30" r="1"/></g><g class="tr1"><g id="bst"><polygon points="12,78 22,50 32,78" fill="#0b5d46"/><polygon points="70,78 78,56 86,78" fill="#0f7157"/><polygon points="122,78 133,46 144,78" fill="#0b5d46"/><polygon points="190,78 198,58 206,78" fill="#0f7157"/></g><use href="#bst" x="240"/></g><rect y="76" width="240" height="24" fill="#eef5ff"/><rect y="80" width="240" height="20" fill="#0d2a66"/><line class="rd1" x1="0" y1="91" x2="480" y2="91" stroke="#8cc0ff" stroke-width="2" stroke-dasharray="14 12"/><g class="drv"><g class="bob"><polygon points="181,64 226,54 226,80 181,69" fill="#ffd57a" class="bm"/><rect x="62" y="34" width="120" height="44" rx="9" fill="url(#bsb)"/><rect x="62" y="70" width="120" height="5" fill="#ffd57a"/><rect x="149" y="28" width="26" height="8" rx="2.5" fill="#ffd57a"/><text x="162" y="34.4" font-family="system-ui,Arial,sans-serif" font-size="5.4" font-weight="800" fill="#7a4c00" text-anchor="middle">GRATIS</text><g fill="#eef5ff"><rect x="69" y="40" width="15" height="14" rx="3"/><rect x="87" y="40" width="15" height="14" rx="3"/><rect x="105" y="40" width="15" height="14" rx="3"/><rect x="123" y="40" width="15" height="14" rx="3"/></g><rect x="143" y="40" width="30" height="14" rx="3" fill="#cfe6ff"/><text x="72" y="67" font-family="Georgia,'Times New Roman',serif" font-size="8.5" font-weight="800" fill="#fff" letter-spacing="2">BRAUN</text><circle cx="179" cy="66" r="2.6" fill="#fff4c2"/><g class="wh"><circle cx="86" cy="78" r="9" fill="#0a2457" stroke="#061a40" stroke-width="1.5"/><circle cx="86" cy="78" r="4" fill="#8cc0ff"/><line x1="86" y1="71" x2="86" y2="85" stroke="#0a2457" stroke-width="1.5"/><line x1="79" y1="78" x2="93" y2="78" stroke="#0a2457" stroke-width="1.5"/></g><g class="wh"><circle cx="156" cy="78" r="9" fill="#0a2457" stroke="#061a40" stroke-width="1.5"/><circle cx="156" cy="78" r="4" fill="#8cc0ff"/><line x1="156" y1="71" x2="156" y2="85" stroke="#0a2457" stroke-width="1.5"/><line x1="149" y1="78" x2="163" y2="78" stroke="#0a2457" stroke-width="1.5"/></g></g></g></g></svg><h2>¡Vivamos juntos este evento!</h2><p class="tx"></p><p class="rg" id="rg"><b>REGÍSTRATE</b> para que te tomemos en cuenta en el transporte y anticipa tu llegada para tomar el transporte el día del evento.</p></div>
 <div class="pane"><h2>Confirma tu asistencia</h2><p class="tx"></p>
-<div class="fm" id="fm"><input id="nm" placeholder="Tu nombre completo" autocomplete="name"><p class="q">¿Usarás el transporte que se contratará?</p><div class="row tr" role="group" aria-label="Transporte"><button type="button" class="btn ghost" id="ts" aria-pressed="false">Sí</button><button type="button" class="btn ghost" id="tn" aria-pressed="false">No</button></div><div class="row as" role="group" aria-label="Asistencia"><button type="button" class="btn ghost" id="ay" aria-pressed="false">¡Ahí estaré!</button><button type="button" class="btn ghost" id="an" aria-pressed="false">No podré ir</button></div><button type="button" class="go" id="go"><span>Confirmar respuestas</span></button><p class="ms" id="ms"></p></div></div>
+<div class="fm" id="fm"><input id="nm" placeholder="Tu nombre completo" autocomplete="name"><button type="button" class="go" id="go"><span>Confirmar asistencia</span></button><p class="ms" id="ms"></p></div></div>
+<div class="pane"><h2>¿Usarás el transporte que se contratará?</h2><p class="tx"></p>
+<div class="fm" id="fm2"><div class="row tr big" role="group" aria-label="Transporte"><button type="button" class="btn ghost" id="ts" aria-pressed="false">Sí</button><button type="button" class="btn ghost" id="tn" aria-pressed="false">No</button></div><p class="ms" id="ms2"></p></div></div>
 <div class="pane"><h2 class="rd">INVITADOS CONFIRMADOS</h2><p class="tx"></p><div class="ls" id="ls" hidden></div><button type="button" class="btn ghost rf" id="rf">🔄 Actualizar lista</button></div>
-<div class="dots"><span></span><span></span><span></span><span></span><span></span></div><small class="sw">↔ Desliza para avanzar o volver</small>
+<div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span></div><small class="sw">↔ Desliza para avanzar o volver</small>
 <div class="row nx"><button class="btn ghost" id="bk" hidden>⬅ Atrás</button><button class="btn" id="nx">Continuar ➜</button></div>
 </section></main>
 <button class="mu" id="mu" aria-label="Música">🔇</button>
@@ -154,8 +156,9 @@ const S=[
 {t:"Tu esfuerzo y compromiso hicieron posible este gran año, y queremos celebrarlo contigo.",x(){}},
 {t:"Para cerrar el año como se debe, ¡estás invitado(a) a nuestra fiesta de fin de año!",x(){$("#tl").classList.add("in")}},
 {t:"Habrá transporte gratuito de ida a las 2:00 p. m. desde las Oficinas de Braun Naucalpan hasta la Bodega de Braun Instalaciones, y uno de regreso a las Oficinas de Naucalpan a las 9:00 p. m.",x(){$("#rg").classList.add("in")}},
-{t:"¿Nos acompañas? Confirma tu asistencia para que no falte nada para ti.",x(){$("#fm").classList.add("in")}},
-{t:"Ellos ya confirmaron su asistencia a la fiesta. ¿No ves tu nombre? Regresa y confirma tu respuesta.",x(){}}];
+{t:"¿Nos acompañas? Escribe tu nombre y confirma tu asistencia para que no falte nada para ti.",x(){$("#fm").classList.add("in")}},
+{t:"Habrá transporte gratuito de ida y de regreso. Indícanos si lo usarás para tomarte en cuenta.",x(){$("#fm2").classList.add("in")}},
+{t:"Ellos ya confirmaron su asistencia a la fiesta. ¿No ves tu nombre? Regresa y confirma tu asistencia.",x(){}}];
 let k=-1,mx=-1;
 function go(){if(ty){ty();return}if(k<S.length-1)show(k+1)}
 function back(){if(ty)ty();if(k>0)show(k-1);else if(k===0)closeEnv()}
@@ -169,9 +172,9 @@ setTimeout(()=>e.classList.remove("open"),1700)}
 function show(i){k=i;
 $$(".pane").forEach((p,j)=>p.classList.toggle("on",j===i));
 $$(".dots span").forEach((d,j)=>d.classList.toggle("on",j===i));
-$("#nx").hidden=i===S.length-1;$("#nx").textContent=i===3?"Ver confirmados ➜":"Continuar ➜";$("#bk").hidden=false;
+$("#nx").hidden=i===S.length-1;$("#nx").textContent=i===4?"Ver confirmados ➜":"Continuar ➜";$("#bk").hidden=false;
 const el=$$(".tx")[i];
-if(i===4&&API)load("").then(draw).catch(()=>{$("#ls").textContent="No pudimos cargar la lista."});
+if(i===5&&API)load("").then(draw).catch(()=>{$("#ls").textContent="No pudimos cargar la lista."});
 if(i<=mx){el.textContent=S[i].t;S[i].x();return}
 mx=i;if(i)boom(30);
 typeTo(el,S[i].t,S[i].x)}
@@ -195,36 +198,47 @@ function draw(d){
 const L=$("#ls"),m=new Map();
 (Array.isArray(d)?d:[]).forEach(x=>{if(x&&x.n)m.set(String(x.n).trim().toLowerCase(),x)});
 const y=[...m.values()].filter(x=>yes(x.a)).sort((a,b)=>String(a.n).localeCompare(String(b.n),"es",{sensitivity:"base"})),
-bus=y.filter(x=>yes(x.t)).length,st=document.createElement("div"),sm=document.createElement("div"),w=document.createElement("div");
-st.className="stats";st.append(stat(y.length,y.length===1?"confirmado":"confirmados"),stat("🚌 "+bus,"en transporte"));
-sm.className="sm";sm.textContent=y.length?"🚌 = usará el transporte":"Aún no hay confirmados: ¡sé el primero! 🎉";
+st=document.createElement("div"),w=document.createElement("div"),out=[st,w];
+st.className="stats";st.append(stat(y.length,y.length===1?"confirmado":"confirmados"));
 w.className="ch";
-y.forEach((x,i)=>{const e=document.createElement("span");e.textContent=String(x.n).trim()+(yes(x.t)?" 🚌":"");e.style.animationDelay=Math.min(i,24)*.04+"s";w.append(e)});
-L.replaceChildren(st,w,sm)}
+y.forEach((x,i)=>{const e=document.createElement("span");e.textContent=String(x.n).trim();e.style.animationDelay=Math.min(i,24)*.04+"s";w.append(e)});
+if(!y.length){const sm=document.createElement("div");sm.className="sm";sm.textContent="Aún no hay confirmados: ¡sé el primero! 🎉";out.push(sm)}
+L.replaceChildren(...out)}
 $("#rf").onclick=()=>{if(!API)return;$("#ls").textContent="Cargando lista…";load("").then(draw).catch(()=>{$("#ls").textContent="No pudimos cargar la lista."})};
 if(API){$("#ls").hidden=false;$("#ls").textContent="Cargando lista…"}
-let AS=null,TR=null,busy=false;
-const GO=$("#go"),LBL="Confirmar respuestas";
+let REG=null,TR=null,busy=false;
+const GO=$("#go"),LBL="Confirmar asistencia";
+const soon=i=>setTimeout(()=>{if(k===i)show(i+1)},1400);
+async function send(nm,t){
+const res=await load(`?nombre=${encodeURIComponent(nm)}&asiste=1&transporte=${t===null?"":t}`);
+if(!Array.isArray(res))throw new Error(res&&res.error?"error del servidor: "+res.error:"el servidor no devolvió una respuesta válida");
+try{draw(res)}catch(_){}}
 function dirty(){if(busy)return;$("#ms").textContent="";GO.classList.remove("done");GO.firstChild.textContent=LBL}
-function mark(a,b,v){$(a).setAttribute("aria-pressed",v===1);$(b).setAttribute("aria-pressed",v===0)}
-$("#ts").onclick=()=>{TR=1;mark("#ts","#tn",1);dirty()};
-$("#tn").onclick=()=>{TR=0;mark("#ts","#tn",0);dirty()};
-$("#ay").onclick=()=>{AS=1;mark("#ay","#an",1);$(".tr").classList.remove("off");dirty()};
-$("#an").onclick=()=>{AS=0;mark("#ay","#an",0);$(".tr").classList.add("off");dirty()};
 $("#nm").addEventListener("input",dirty);
+// Paso 1: nombre + confirmar asistencia
 GO.onclick=async()=>{
 if(busy)return;
-const nm=$("#nm").value.trim(),m=$("#ms");
-if(!nm){m.textContent="Escribe tu nombre para registrarte.";$("#nm").focus();return}
-if(AS===null){m.textContent="Elige una opción: ¡Ahí estaré! o No podré ir.";return}
-const si=AS===1;
-if(si&&TR===null){m.textContent="Indica si usarás el transporte (Sí o No).";return}
-const ok=si?`¡Qué gusto, ${nm}! Te esperamos en la fiesta 🎉${TR?" Anotamos que usarás el transporte.":""}`:`Gracias por avisar, ${nm}. ¡Te vamos a extrañar!`;
-const fin=()=>{m.textContent=ok;GO.classList.add("done");GO.firstChild.textContent="¡Respuesta enviada! ✓";if(si)boom(90)};
+const nm=$("#nm").value.trim().replace(/\s+/g," "),m=$("#ms");
+if(!nm){m.textContent="Escribe tu nombre para confirmar.";$("#nm").focus();return}
+if(GO.classList.contains("done")&&REG===nm){show(4);return}
+const fin=()=>{REG=nm;m.textContent=`¡Qué gusto, ${nm}! Te esperamos en la fiesta 🎉`;GO.classList.add("done");GO.firstChild.textContent="¡Asistencia confirmada! ✓";boom(90);soon(3)};
 if(!API){fin();return}
 busy=true;GO.classList.add("sending");GO.firstChild.textContent="Enviando…";m.textContent="";
-try{const res=await load(`?nombre=${encodeURIComponent(nm)}&asiste=${si?1:0}&transporte=${si?TR:""}`);if(!Array.isArray(res))throw new Error(res&&res.error?"error del servidor: "+res.error:"el servidor no devolvió una respuesta válida");try{draw(res)}catch(_){}busy=false;GO.classList.remove("sending");fin()}
-catch(e){busy=false;GO.classList.remove("sending");GO.firstChild.textContent=LBL;m.textContent=`No pudimos registrar tu respuesta (${why(e)}). Intenta de nuevo.`}}
+try{await send(nm,TR);busy=false;GO.classList.remove("sending");fin()}
+catch(e){busy=false;GO.classList.remove("sending");GO.firstChild.textContent=LBL;m.textContent=`No pudimos registrar tu asistencia (${why(e)}). Intenta de nuevo.`}};
+// Paso 2: transporte (Sí / No)
+function mark(v){$("#ts").setAttribute("aria-pressed",v===1);$("#tn").setAttribute("aria-pressed",v===0)}
+function pick(v){
+const m=$("#ms2");
+if(busy)return;
+if(!REG){m.textContent="Primero confirma tu asistencia en la página anterior.";return}
+const prev=TR;TR=v;mark(v);
+const fin=()=>{m.textContent=v?"¡Listo! Anotamos que usarás el transporte 🚌":"Listo, anotamos que no usarás el transporte.";soon(4)};
+if(!API){fin();return}
+busy=true;m.textContent="Enviando…";
+send(REG,v).then(()=>{busy=false;fin()}).catch(e=>{busy=false;TR=prev;mark(prev);m.textContent=`No pudimos guardar tu respuesta (${why(e)}). Intenta de nuevo.`})}
+$("#ts").onclick=()=>pick(1);
+$("#tn").onclick=()=>pick(0);
 // Música navideña sencilla (Jingle Bells), generada en el navegador
 const FR={C:261.63,D:293.66,E:329.63,F:349.23,G:392,R:0},A_="E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 ",B_="F1 F1 F1.5 F.5 F1 E1 E.5 E.5 E1 E1 D1 D1 E1 D2 G2 ",C_="F1 F1 F1.5 F.5 F1 E1 E.5 E.5 E1 G1 G1 F1 D1 C4 ";
 const N=(A_+B_+A_+C_+"R2").split(" ").map(x=>[FR[x[0]],+x.slice(1)]);
