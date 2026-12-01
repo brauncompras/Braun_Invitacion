@@ -80,7 +80,11 @@ input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;bord
 .bm{animation:bmb 1.2s ease-in-out infinite}@keyframes bmb{50%{opacity:.45}}
 .rg{visibility:hidden;margin:6px 0 0;padding:10px 14px;border-radius:14px;background:rgba(255,213,122,.24);border:2px solid var(--g2);color:var(--g1);font-weight:700;font-size:.95rem;line-height:1.45}.rg b{letter-spacing:.06em}
 .rg.in{visibility:visible;animation:fi .6s,gl 2s ease-in-out .6s infinite}@keyframes gl{50%{box-shadow:0 0 16px 2px #ffd57a99}}
-.tr.big{margin:14px 0 4px}.tr.big .btn{min-width:120px;padding:14px 26px;font-size:1.05rem}
+.as{margin-bottom:4px}.go.sel{animation:none;background:linear-gradient(120deg,#0b3d91,#1f6fe0)}.go.sel::after{display:none}
+.ms.okm{margin-top:12px;padding:12px 14px;border-radius:14px;background:rgba(24,169,106,.14);border:2px solid #18a96a;color:#0b6b43;font-weight:700;line-height:1.45;animation:trin .45s ease both}
+.ms.err{margin-top:10px;color:#b3261e;font-weight:600}
+@media (prefers-color-scheme:dark){.ms.okm{color:#8cf5c0}.ms.err{color:#ff9d94}}
+.trw{display:none}.trw.show{display:block;animation:trin .45s ease both}@keyframes trin{from{opacity:0;transform:translateY(-8px)}}
 .go{position:relative;overflow:hidden;width:100%;margin-top:12px;padding:15px 20px;border:0;border-radius:999px;font:800 1.05rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.02em;color:#fff;cursor:pointer;background:linear-gradient(120deg,#0b3d91,#1f6fe0,#0b3d91);background-size:200% 100%;animation:gp 1.6s ease-in-out infinite,gb 4s linear infinite}
 .go::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,#ffffff88,transparent);transform:skewX(-20deg);animation:gsw 2.2s ease-in-out infinite}
 @keyframes gp{0%,100%{transform:scale(1);box-shadow:0 6px 18px #1f6fe066,0 0 0 0 #1f6fe0aa}50%{transform:scale(1.035);box-shadow:0 8px 24px #1f6fe0aa,0 0 0 10px #1f6fe000}}
@@ -98,6 +102,7 @@ input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;bord
 .rf{margin-top:12px}.ch{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:8px;max-height:110px;overflow:auto}.ch span{background:linear-gradient(120deg,var(--b2),var(--b3));color:#fff;border-radius:999px;padding:4px 10px;animation:pp .4s both}@keyframes pp{from{opacity:0;transform:scale(.5)}}
 .mu{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff40;color:#fff;font-size:1.3rem;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.fl,.bk,.cf{display:none}}
+.adm{position:fixed;inset:0;z-index:40;overflow:auto;background:var(--b1);color:var(--ice);padding:calc(20px + env(safe-area-inset-top,0px)) 18px 30px;box-sizing:border-box;line-height:1.5}.adm h3{margin:0 0 12px;font:800 1.2rem Georgia,serif}.adm p{margin:6px 0}.adm .btn{margin-top:14px}
 </style></head><body>
 <main class="scene">
 <div class="env" id="env"><div class="bk0"></div><div class="lt">Fiesta de fin de año</div><div class="fp"></div><div class="pk"></div><div class="sl">B</div><div class="hint">Toca el sobre para abrirlo ✨</div></div>
@@ -108,17 +113,15 @@ input{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;bord
 <div class="tl" id="tl"><div class="t"><span>📅</span><div><small>Fecha</small><b id="f1"></b></div></div><div class="t"><span>🕗</span><div><small>Hora</small><b id="f2"></b></div></div><a class="t" href="https://maps.app.goo.gl/kbfKrcKm3XKzKWvu7?g_st=ac" target="_blank" rel="noopener"><span>📍</span><div><small>Lugar · toca para ver el mapa</small><b id="f3"></b></div></a></div></div>
 <div class="pane"><svg class="bs" viewBox="0 0 240 100" role="img" aria-label="Autobús de transporte gratuito"><defs><linearGradient id="bsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061a40"/><stop offset="1" stop-color="#1f6fe0"/></linearGradient><linearGradient id="bsb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b8cff"/><stop offset="1" stop-color="#0f4bb8"/></linearGradient><clipPath id="bsc"><rect width="240" height="100" rx="14"/></clipPath></defs><g clip-path="url(#bsc)"><rect width="240" height="100" fill="url(#bsk)"/><g fill="#fff"><circle cx="20" cy="14" r="1.2"/><circle cx="58" cy="26" r="1"/><circle cx="104" cy="12" r="1.4"/><circle cx="150" cy="24" r="1"/><circle cx="196" cy="10" r="1.2"/><circle cx="226" cy="30" r="1"/></g><g class="tr1"><g id="bst"><polygon points="12,78 22,50 32,78" fill="#0b5d46"/><polygon points="70,78 78,56 86,78" fill="#0f7157"/><polygon points="122,78 133,46 144,78" fill="#0b5d46"/><polygon points="190,78 198,58 206,78" fill="#0f7157"/></g><use href="#bst" x="240"/></g><rect y="76" width="240" height="24" fill="#eef5ff"/><rect y="80" width="240" height="20" fill="#0d2a66"/><line class="rd1" x1="0" y1="91" x2="480" y2="91" stroke="#8cc0ff" stroke-width="2" stroke-dasharray="14 12"/><g class="drv"><g class="bob"><polygon points="181,64 226,54 226,80 181,69" fill="#ffd57a" class="bm"/><rect x="62" y="34" width="120" height="44" rx="9" fill="url(#bsb)"/><rect x="62" y="70" width="120" height="5" fill="#ffd57a"/><rect x="149" y="28" width="26" height="8" rx="2.5" fill="#ffd57a"/><text x="162" y="34.4" font-family="system-ui,Arial,sans-serif" font-size="5.4" font-weight="800" fill="#7a4c00" text-anchor="middle">GRATIS</text><g fill="#eef5ff"><rect x="69" y="40" width="15" height="14" rx="3"/><rect x="87" y="40" width="15" height="14" rx="3"/><rect x="105" y="40" width="15" height="14" rx="3"/><rect x="123" y="40" width="15" height="14" rx="3"/></g><rect x="143" y="40" width="30" height="14" rx="3" fill="#cfe6ff"/><text x="72" y="67" font-family="Georgia,'Times New Roman',serif" font-size="8.5" font-weight="800" fill="#fff" letter-spacing="2">BRAUN</text><circle cx="179" cy="66" r="2.6" fill="#fff4c2"/><g class="wh"><circle cx="86" cy="78" r="9" fill="#0a2457" stroke="#061a40" stroke-width="1.5"/><circle cx="86" cy="78" r="4" fill="#8cc0ff"/><line x1="86" y1="71" x2="86" y2="85" stroke="#0a2457" stroke-width="1.5"/><line x1="79" y1="78" x2="93" y2="78" stroke="#0a2457" stroke-width="1.5"/></g><g class="wh"><circle cx="156" cy="78" r="9" fill="#0a2457" stroke="#061a40" stroke-width="1.5"/><circle cx="156" cy="78" r="4" fill="#8cc0ff"/><line x1="156" y1="71" x2="156" y2="85" stroke="#0a2457" stroke-width="1.5"/><line x1="149" y1="78" x2="163" y2="78" stroke="#0a2457" stroke-width="1.5"/></g></g></g></g></svg><h2>¡Vivamos juntos este evento!</h2><p class="tx"></p><p class="rg" id="rg"><b>REGÍSTRATE</b> para que te tomemos en cuenta en el transporte y anticipa tu llegada para tomar el transporte el día del evento.</p></div>
 <div class="pane"><h2>Confirma tu asistencia</h2><p class="tx"></p>
-<div class="fm" id="fm"><input id="nm" placeholder="Tu nombre completo" autocomplete="name"><button type="button" class="go" id="go"><span>Confirmar asistencia</span></button><p class="ms" id="ms"></p></div></div>
-<div class="pane"><h2>¿Usarás el transporte que se contratará?</h2><p class="tx"></p>
-<div class="fm" id="fm2"><div class="row tr big" role="group" aria-label="Transporte"><button type="button" class="btn ghost" id="ts" aria-pressed="false">Sí</button><button type="button" class="btn ghost" id="tn" aria-pressed="false">No</button></div><p class="ms" id="ms2"></p></div></div>
-<div class="pane"><h2 class="rd">INVITADOS CONFIRMADOS</h2><p class="tx"></p><div class="ls" id="ls" hidden></div><button type="button" class="btn ghost rf" id="rf">🔄 Actualizar lista</button></div>
-<div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span></div><small class="sw">↔ Desliza para avanzar o volver</small>
+<div class="fm" id="fm"><input id="nm" placeholder="Escribe tu nombre completo" autocomplete="name"><button type="button" class="go" id="ca"><span>Confirmar asistencia</span></button><div class="trw" id="trw"><p class="q">Último paso: ¿Usarás el transporte contratado?</p><div class="row tr" role="group" aria-label="Transporte"><button type="button" class="btn ghost" id="ts" aria-pressed="false">Sí</button><button type="button" class="btn ghost" id="tn" aria-pressed="false">No</button></div></div><p class="ms" id="ms" role="status" aria-live="polite"></p></div><div class="ls"><div id="ln"></div><div class="ch" id="lc"></div></div></div>
+<div class="dots"><span></span><span></span><span></span><span></span></div><small class="sw">↔ Desliza para avanzar o volver</small>
 <div class="row nx"><button class="btn ghost" id="bk" hidden>⬅ Atrás</button><button class="btn" id="nx">Continuar ➜</button></div>
 </section></main>
+<div class="adm" id="adm" hidden></div>
 <button class="mu" id="mu" aria-label="Música">🔇</button>
 <script>
-// EDITA AQUÍ: enlace de la lista de confirmados (Google Apps Script, termina en /exec)
-const API="https://script.google.com/macros/s/AKfycbybDpCrmfLOSWxVrOonCZfaOSX-ZeQmPK28yzxIYNT0-R-SE9udZO5AWpgBgpO9G41Hkw/exec";
+// EDITA AQUÍ: pega el enlace de tu base de datos de Firebase (termina en .firebaseio.com). Si lo dejas vacío, los registros solo se guardan en este dispositivo.
+const DB="https://lista-invitados-5c8da-default-rtdb.firebaseio.com/";
 // EDITA AQUÍ: fecha, hora y lugar de la fiesta
 const F={fecha:"Viernes 18 de diciembre del 2026",hora:"3:00 p. m. a 8:00 p. m.",lugar:"Bodega de Braun Instalaciones"};
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),RM=matchMedia("(prefers-reduced-motion: reduce)").matches,LITE=/[?&]lite/.test(location.search)||(!/[?&]full/.test(location.search)&&((navigator.connection&&(navigator.connection.saveData||/2g|3g/.test(navigator.connection.effectiveType)))||navigator.hardwareConcurrency<=4)),r=(a,b)=>a+Math.random()*(b-a);
@@ -156,9 +159,7 @@ const S=[
 {t:"Tu esfuerzo y compromiso hicieron posible este gran año, y queremos celebrarlo contigo.",x(){}},
 {t:"Para cerrar el año como se debe, ¡estás invitado(a) a nuestra fiesta de fin de año!",x(){$("#tl").classList.add("in")}},
 {t:"Habrá transporte gratuito de ida a las 2:00 p. m. desde las Oficinas de Braun Naucalpan hasta la Bodega de Braun Instalaciones, y uno de regreso a las Oficinas de Naucalpan a las 9:00 p. m.",x(){$("#rg").classList.add("in")}},
-{t:"¿Nos acompañas? Escribe tu nombre y confirma tu asistencia para que no falte nada para ti.",x(){$("#fm").classList.add("in")}},
-{t:"Habrá transporte gratuito de ida y de regreso. Indícanos si lo usarás para tomarte en cuenta.",x(){$("#fm2").classList.add("in")}},
-{t:"Ellos ya confirmaron su asistencia a la fiesta. ¿No ves tu nombre? Regresa y confirma tu asistencia.",x(){}}];
+{t:"¿Nos acompañas? Confirma tu asistencia para que no falte nada para ti.",x(){$("#fm").classList.add("in")}}];
 let k=-1,mx=-1;
 function go(){if(ty){ty();return}if(k<S.length-1)show(k+1)}
 function back(){if(ty)ty();if(k>0)show(k-1);else if(k===0)closeEnv()}
@@ -169,19 +170,18 @@ c.classList.add("bye");
 setTimeout(()=>{c.classList.remove("show","bye");e.classList.remove("away")},450);
 setTimeout(()=>e.classList.remove("out"),900);
 setTimeout(()=>e.classList.remove("open"),1700)}
-function show(i){k=i;
+function show(i){k=i;if(i===S.length-1)lista();
 $$(".pane").forEach((p,j)=>p.classList.toggle("on",j===i));
 $$(".dots span").forEach((d,j)=>d.classList.toggle("on",j===i));
-$("#nx").hidden=i===S.length-1;$("#nx").textContent=i===4?"Ver confirmados ➜":"Continuar ➜";$("#bk").hidden=false;
+$("#nx").hidden=i===S.length-1;$("#bk").hidden=false;
 const el=$$(".tx")[i];
-if(i===5&&API)load("").then(draw).catch(()=>{$("#ls").textContent="No pudimos cargar la lista."});
 if(i<=mx){el.textContent=S[i].t;S[i].x();return}
 mx=i;if(i)boom(30);
 typeTo(el,S[i].t,S[i].x)}
 let sx=null,sw=0;const cd=$("#card");
 cd.onpointerdown=e=>{sx=e.target.closest("input")?null:e.clientX};
 cd.onpointerup=e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>50){sw=Date.now();d<0?go():back()}};
-cd.onclick=e=>{if(Date.now()-sw<400||e.target.closest(".fm,#bk,#rf,a"))return;go()};
+cd.onclick=e=>{if(Date.now()-sw<400||e.target.closest(".fm,#bk,a"))return;go()};
 $("#bk").onclick=back;
 $("#env").onclick=function(){
 if(this.classList.contains("open"))return;
@@ -189,56 +189,58 @@ this.classList.add("open");boom(60);if(!mus){mus=1;tog()}
 setTimeout(()=>this.classList.add("out"),800);
 setTimeout(()=>{this.classList.add("away");$("#card").classList.add("show")},1700);
 setTimeout(()=>{if(k<0&&this.classList.contains("open"))go()},2500)};
-const load=q=>{const c=typeof AbortController!=="undefined"?new AbortController():null,t=setTimeout(()=>c&&c.abort(),25000);
-return fetch(API+q,{cache:"no-store",signal:c?c.signal:undefined}).then(r=>r.text()).then(x=>{clearTimeout(t);try{return JSON.parse(x)}catch(e){throw new Error("el servidor no devolvió una respuesta válida")}}).catch(e=>{clearTimeout(t);throw e})};
 const why=e=>e&&e.name==="AbortError"?"tardó demasiado en responder":/Failed to fetch|NetworkError|Load failed/i.test(String(e&&e.message))?"no hay conexión con el servidor":String(e&&e.message||e).slice(0,80);
-const yes=v=>v===1||v===true||/^(1|s[ií]|true)$/i.test(String(v).trim());
-function stat(n,l){const d=document.createElement("div"),b=document.createElement("b"),sp=document.createElement("span");b.textContent=n;sp.textContent=l;d.append(b,sp);return d}
-function draw(d){
-const L=$("#ls"),m=new Map();
-(Array.isArray(d)?d:[]).forEach(x=>{if(x&&x.n)m.set(String(x.n).trim().toLowerCase(),x)});
-const y=[...m.values()].filter(x=>yes(x.a)).sort((a,b)=>String(a.n).localeCompare(String(b.n),"es",{sensitivity:"base"})),
-st=document.createElement("div"),w=document.createElement("div"),out=[st,w];
-st.className="stats";st.append(stat(y.length,y.length===1?"confirmado":"confirmados"));
-w.className="ch";
-y.forEach((x,i)=>{const e=document.createElement("span");e.textContent=String(x.n).trim();e.style.animationDelay=Math.min(i,24)*.04+"s";w.append(e)});
-if(!y.length){const sm=document.createElement("div");sm.className="sm";sm.textContent="Aún no hay confirmados: ¡sé el primero! 🎉";out.push(sm)}
-L.replaceChildren(...out)}
-$("#rf").onclick=()=>{if(!API)return;$("#ls").textContent="Cargando lista…";load("").then(draw).catch(()=>{$("#ls").textContent="No pudimos cargar la lista."})};
-if(API){$("#ls").hidden=false;$("#ls").textContent="Cargando lista…"}
-let REG=null,TR=null,busy=false;
-const GO=$("#go"),LBL="Confirmar asistencia";
-const soon=i=>setTimeout(()=>{if(k===i)show(i+1)},1400);
-async function send(nm,t){
-const res=await load(`?nombre=${encodeURIComponent(nm)}&asiste=1&transporte=${t===null?"":t}`);
-if(!Array.isArray(res))throw new Error(res&&res.error?"error del servidor: "+res.error:"el servidor no devolvió una respuesta válida");
-try{draw(res)}catch(_){}}
-function dirty(){if(busy)return;$("#ms").textContent="";GO.classList.remove("done");GO.firstChild.textContent=LBL}
-$("#nm").addEventListener("input",dirty);
-// Paso 1: nombre + confirmar asistencia
-GO.onclick=async()=>{
-if(busy)return;
-const nm=$("#nm").value.trim().replace(/\s+/g," "),m=$("#ms");
-if(!nm){m.textContent="Escribe tu nombre para confirmar.";$("#nm").focus();return}
-if(GO.classList.contains("done")&&REG===nm){show(4);return}
-const fin=()=>{REG=nm;m.textContent=`¡Qué gusto, ${nm}! Te esperamos en la fiesta 🎉`;GO.classList.add("done");GO.firstChild.textContent="¡Asistencia confirmada! ✓";boom(90);soon(3)};
-if(!API){fin();return}
-busy=true;GO.classList.add("sending");GO.firstChild.textContent="Enviando…";m.textContent="";
-try{await send(nm,TR);busy=false;GO.classList.remove("sending");fin()}
-catch(e){busy=false;GO.classList.remove("sending");GO.firstChild.textContent=LBL;m.textContent=`No pudimos registrar tu asistencia (${why(e)}). Intenta de nuevo.`}};
-// Paso 2: transporte (Sí / No)
+const LK="braun-registros",URLB=(DB||"").trim().replace(/\/+$/,"");
+const clave=n=>n.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"_").replace(/^_+|_+$/g,"")||"inv"+Date.now();
+const loc=()=>{try{return JSON.parse(localStorage.getItem(LK)||"{}")||{}}catch(e){return{}}};
+const lim=ms=>{const c=typeof AbortController!=="undefined"?new AbortController():null;return[c&&c.signal,setTimeout(()=>c&&c.abort(),ms)]};
+async function leer(){
+if(!URLB)return loc();
+const[sg,t]=lim(15000);
+try{const r=await fetch(URLB+"/registros.json",{cache:"no-store",signal:sg||undefined});if(!r.ok)throw new Error("error "+r.status);return(await r.json())||{}}finally{clearTimeout(t)}}
+async function enviar(n,v){
+const reg={nombre:n,transporte:v,fecha:new Date().toISOString()},k=clave(n);
+if(!URLB){const d=loc();d[k]=reg;try{localStorage.setItem(LK,JSON.stringify(d))}catch(e){}return}
+const[sg,t]=lim(20000);
+try{const r=await fetch(URLB+"/registros/"+k+".json",{method:"PUT",body:JSON.stringify(reg),signal:sg||undefined});if(!r.ok)throw new Error("error "+r.status)}finally{clearTimeout(t)}}
+async function lista(){
+const n=$("#ln"),c=$("#lc");
+try{const L=Object.values(await leer()).map(x=>String(x&&x.nombre||"")).filter(Boolean);
+n.textContent=L.length?`Ya confirmaron ${L.length} compañeros 🎉`:"Sé el primero en confirmar 🎉";
+c.textContent="";L.slice(0,200).forEach(x=>{const e=document.createElement("span");e.textContent=x;c.append(e)})}
+catch(e){n.textContent=""}}
+async function admin(){
+const A=$("#adm");A.hidden=false;A.textContent="Cargando registros…";
+try{const L=Object.values(await leer()).filter(x=>x&&x.nombre).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha))),si=L.filter(x=>x.transporte==1).length;
+A.textContent="";
+const h=document.createElement("h3");h.textContent=`${L.length} confirmados · ${si} usarán transporte · ${L.length-si} no`;A.append(h);
+L.forEach((x,i)=>{const p=document.createElement("p");p.textContent=`${i+1}. ${x.nombre} — ${x.transporte==1?"Sí usa transporte":"No usa transporte"}`;A.append(p)});
+const b=document.createElement("button");b.className="btn";b.textContent="Copiar lista";
+b.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(L.map(x=>x.nombre+"\t"+(x.transporte==1?"Sí":"No")).join("\n"));b.textContent="¡Copiada!"};A.append(b)}
+catch(e){A.textContent="No se pudieron cargar los registros ("+why(e)+")."}}
+let TR=null,busy=false,OKN="";
+const CA=$("#ca"),MS=$("#ms"),NM=$("#nm");
+function msg(t,c){MS.textContent=t;MS.className="ms"+(c?" "+c:"")}
 function mark(v){$("#ts").setAttribute("aria-pressed",v===1);$("#tn").setAttribute("aria-pressed",v===0)}
-function pick(v){
-const m=$("#ms2");
+const nombre=()=>NM.value.trim().replace(/\s+/g," ");
+const nombreOk=n=>n.split(" ").length>=2&&n.length>=5;
+NM.addEventListener("input",()=>{if(busy)return;if(OKN){OKN="";TR=null;mark(-1);msg("")}else if(MS.classList.contains("err"))msg("")});
+CA.onclick=()=>{
 if(busy)return;
-if(!REG){m.textContent="Primero confirma tu asistencia en la página anterior.";return}
-const prev=TR;TR=v;mark(v);
-const fin=()=>{m.textContent=v?"¡Listo! Anotamos que usarás el transporte 🚌":"Listo, anotamos que no usarás el transporte.";soon(4)};
-if(!API){fin();return}
-busy=true;m.textContent="Enviando…";
-send(REG,v).then(()=>{busy=false;fin()}).catch(e=>{busy=false;TR=prev;mark(prev);m.textContent=`No pudimos guardar tu respuesta (${why(e)}). Intenta de nuevo.`})}
-$("#ts").onclick=()=>pick(1);
-$("#tn").onclick=()=>pick(0);
+if(!nombreOk(nombre())){msg("Escribe tu nombre completo (nombre y apellido).","err");NM.focus();return}
+msg("");CA.classList.add("sel");
+const t=$("#trw");t.classList.add("show");setTimeout(()=>t.scrollIntoView({block:"nearest",behavior:"smooth"}),80)};
+async function guardar(v){
+if(busy)return;
+const n=nombre();
+if(!nombreOk(n)){msg("Escribe tu nombre completo (nombre y apellido).","err");NM.focus();return}
+TR=v;mark(v);
+const fin=()=>{OKN=n;msg(`✅ ¡Listo, ${n}! Tu asistencia quedó registrada correctamente. ${v?"Anotamos que usarás el transporte.":"Anotamos que no usarás el transporte."}`,"okm");boom(90)};
+busy=true;msg("Guardando tu asistencia…");
+try{await enviar(n,v);busy=false;fin();lista()}
+catch(e){busy=false;TR=null;mark(-1);msg(`No pudimos guardar tu asistencia (${why(e)}). Toca Sí o No para intentar de nuevo.`,"err")}}
+$("#ts").onclick=()=>guardar(1);
+$("#tn").onclick=()=>guardar(0);
 // Música navideña sencilla (Jingle Bells), generada en el navegador
 const FR={C:261.63,D:293.66,E:329.63,F:349.23,G:392,R:0},A_="E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 ",B_="F1 F1 F1.5 F.5 F1 E1 E.5 E.5 E1 E1 D1 D1 E1 D2 G2 ",C_="F1 F1 F1.5 F.5 F1 E1 E.5 E.5 E1 G1 G1 F1 D1 C4 ";
 const N=(A_+B_+A_+C_+"R2").split(" ").map(x=>[FR[x[0]],+x.slice(1)]);
@@ -247,4 +249,5 @@ function tone(f,d){for(const h of [1,2]){const o=ac.createOscillator(),g=ac.crea
 function step(){if(!on)return;const[f,b]=N[ni++%N.length];if(f)tone(f,b*.45);tm=setTimeout(step,b*450)}
 function tog(){ac=ac||new(window.AudioContext||window.webkitAudioContext)();clearTimeout(tm);on=!on;if(on){ac.resume();step()}$("#mu").textContent=on?"🔊":"🔇"}
 $("#mu").onclick=tog;
+if(location.hash==="#registros")admin();
 </script></body></html>
